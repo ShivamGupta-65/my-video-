@@ -1,0 +1,6 @@
+{
+  "name": "Video Downloader & Audio Converter",
+  "description": "Convert local videos to audio and download videos from multiple platforms (YouTube, Instagram, etc.) in multiple formats and qualities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
